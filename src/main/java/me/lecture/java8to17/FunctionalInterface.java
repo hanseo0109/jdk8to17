@@ -2,11 +2,11 @@ package me.lecture.java8to17;
 
 import java.util.function.*;
 
-public class Foo {
+public class FunctionalInterface {
     public static void main(String[] args) {
 
-//        Plus10 plus10 = new Plus10();
-//        System.out.println("plus10 = " + plus10.apply(1));
+        Plus10 plus = new Plus10();
+        System.out.println("plus = " + plus.apply(1));
 
         Function<Integer, Integer> plus10 = (i) -> i + 10;
         Function<Integer, Integer> multiply2 = (i) -> i * 2;
