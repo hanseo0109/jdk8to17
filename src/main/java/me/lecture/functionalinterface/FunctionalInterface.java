@@ -1,4 +1,4 @@
-package me.lecture.java8to17;
+package me.lecture.functionalinterface;
 
 import java.util.function.*;
 
@@ -13,7 +13,7 @@ public class FunctionalInterface {
 
         Function<Integer, Integer> multiply2AndPlus10ToCompose = plus10.compose(multiply2);
         System.out.println("multiply2AndPlus10.apply(2) = " + multiply2AndPlus10ToCompose.apply(2));
-        
+
         Function<Integer, Integer> multiply2AndPlus10AndThen = plus10.andThen(multiply2);
         System.out.println("multiply2AndPlus10AndThen.apply(2) = " + multiply2AndPlus10AndThen.apply(2));
 
