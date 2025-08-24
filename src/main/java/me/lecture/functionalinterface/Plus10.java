@@ -1,4 +1,4 @@
-package me.lecture.java8to17;
+package me.lecture.functionalinterface;
 
 import java.util.function.Function;
 
